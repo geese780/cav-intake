@@ -1,5 +1,10 @@
 {
-  "canvases": {},
+  "canvases": {
+    "C0BN2Q2J63W": {
+      "canvasId": "F0CNRBTDB0E",
+      "hash": "11e9196988bf0b8a"
+    }
+  },
   "nudges": {
     "1109577": "2026-12-02T18:04:03.180Z"
   }
